@@ -1,0 +1,45 @@
+:root {
+  font-family: "Times New Roman", Times, serif;
+  color: #F2F2F5;
+  background: #0E0E10;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+
+  --bg: #0E0E10;
+  --surface: #232327;
+  --surface-soft: #3E3E45;
+  --border: #63636E;
+  --muted: #9A9AA6;
+  --heading: #C9C9D2;
+  --text: #F2F2F5;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  background: var(--bg);
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  font-family: "Times New Roman", Times, serif;
+  color: var(--text);
+  background: var(--bg);
+}
+
+#root {
+  min-height: 100vh;
+  background: var(--bg);
+}
+
+button, input, textarea, select {
+  font: inherit;
+}
+
+a {
+  color: inherit;
+}
